@@ -1,0 +1,15 @@
+{
+  "name": "webin-marketplace-launch",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-portal.mjs",
+    "test": "node --test license-patches/*.test.mjs && node scripts/build-portal.mjs --check && node scripts/verify-portal.mjs"
+  },
+  "devDependencies": {
+    "parse5": "7.3.0",
+    "playwright-core": "1.65.2",
+    "saxes": "6.0.0",
+    "yaml": "2.9.1"
+  }
+}

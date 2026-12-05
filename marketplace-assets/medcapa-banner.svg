@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="548" viewBox="0 0 1120 548" role="img">
+<title>MedCAPA Context — CAPA traceability</title>
+<defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="white" opacity=".30"/></pattern></defs>
+<rect width="1120" height="548" fill="#f7f9fd"/><rect x="742" width="378" height="548" fill="#6843a0"/><rect x="742" width="378" height="548" fill="url(#dots)"/>
+<g stroke="white" fill="none" opacity=".34"><path d="m756 293 169-101 170 99-170 101z m0 25 169 99 170-101 m-339 26 169 98 170-100"/><path d="M925 110v360" stroke-dasharray="5 7"/></g>
+<g transform="translate(852 192)"><path d="M54 23h36v31h31v36H90v31H54V90H23V54h31z" fill="none" stroke="white" stroke-width="7"/><path d="m50 72 15 13 30-31" fill="none" stroke="white" stroke-width="8"/></g>
+<g font-family="Arial, sans-serif" fill="#17263e"><text x="60" y="76" font-size="25" font-weight="bold">Webin Studio</text><text x="60" y="197" font-size="19" fill="#6843a0" letter-spacing="2">CAPA TRACEABILITY</text><text x="57" y="279" font-weight="bold" font-size="66" letter-spacing="-3">MedCAPA Context</text><text x="60" y="343" font-size="25">Trace quality holds to their evidence.</text><path d="M60 432h614" stroke="#b5c1cf"/><text x="60" y="478" font-size="20">Jira Cloud   /   Atlassian Forge</text></g></svg>

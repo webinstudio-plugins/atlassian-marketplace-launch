@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 340" width="530" height="340" role="img">
+<title>Three workflow apps sharing Atlassian Forge infrastructure</title>
+<defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#b8c5dc"/></pattern>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M1 0v5" stroke="#91acf2"/></pattern>
+</defs>
+<rect width="530" height="340" rx="2" fill="#f1f5fc"/><rect width="530" height="340" fill="url(#dots)"/>
+<g fill="none" stroke="#9caccc" stroke-dasharray="4 4"><path d="M58 193 265 73l206 120-206 119z"/><path d="M128 125v116m275-116v116M265 45v265"/></g>
+<g stroke="#2a4d9e" stroke-linejoin="round">
+<path d="m117 208 148-85 149 85-149 86z" fill="#fff"/><path d="m117 208 148 86v10l-148-86z" fill="#b5c9f3"/><path d="m265 294 149-86v10l-149 86z" fill="#6e95e9"/>
+<path d="m125 176 140-80 140 80-140 81z" fill="#dbe7ff"/><path d="m125 176 140 81v9l-140-81z" fill="#aac3ff"/><path d="m265 257 140-81v9l-140 81z" fill="#6590ed"/>
+<path d="m131 142 134-77 134 77-134 78z" fill="#f8fbff"/><path d="m131 142 134 78v10l-134-78z" fill="url(#hatch)"/><path d="m265 220 134-78v10l-134 78z" fill="#85a8fd"/>
+</g>
+<g transform="matrix(.93 -.535 .93 .535 147 143)" fill="none" stroke="#345dbf"><rect width="123" height="123" rx="3" stroke-dasharray="3 3"/>
+<rect x="10" y="12" width="35" height="35" fill="#e0eaff"/><rect x="75" y="12" width="35" height="35" fill="#e0eaff"/><rect x="43" y="80" width="35" height="30" fill="#e0eaff"/>
+<path d="M29 46v16h62V47 M60 62v18" stroke-width="3"/><g fill="#2457c9" stroke="none"><path d="m18 21 10-3 10 3v8q0 8-10 12-10-5-10-12z"/><path d="M82 39V28h5v11zm8 0V24h5v15zm8 0V19h5v20z"/><path d="M57 85h7v6h6v7h-6v6h-7v-6h-6v-7h6z"/></g></g>
+<g fill="none" stroke="#63799e"><path d="M331 104h29l19-24h50M151 214h-30l-17 18H65"/></g>
+<g fill="#234172" font-family="monospace" font-size="10" letter-spacing="1"><text x="373" y="73">APP LAYER</text><text x="48" y="248">FORGE</text></g><g fill="#2053c7"><circle cx="331" cy="104" r="3"/><circle cx="151" cy="214" r="3"/></g>
+<g stroke="#879bbd"><path d="M13 21h15m-8-8v16m482-8h15m-8-8v16M13 319h15m-8-8v16m482-8h15m-8-8v16"/></g></svg>
